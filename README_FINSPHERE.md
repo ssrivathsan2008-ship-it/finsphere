@@ -11,6 +11,22 @@
 
 ---
 
+## 🎬 Walkthrough Demo & Screenshots
+
+![FinSphere AI Walkthrough Demo](docs/demo/finsphere_demo.gif)
+
+> 📹 **Video Walkthrough (MP4)**: [`docs/demo/finsphere_demo_walkthrough.mp4`](docs/demo/finsphere_demo_walkthrough.mp4)
+
+| Module | High-Resolution Preview |
+| :--- | :--- |
+| **01. Executive Command Center** | ![Executive Dashboard](docs/screenshots/01_executive_dashboard.png) |
+| **02. Personal Finance & Budgets** | ![Personal Finance](docs/screenshots/02_personal_finance.png) |
+| **03. Family Governance & Approvals** | ![Family Finance](docs/screenshots/03_family_finance.png) |
+| **04. Small Business & Cash Flow** | ![Small Business](docs/screenshots/04_business_cashflow.png) |
+| **05. AI Financial Intelligence** | ![AI Intelligence](docs/screenshots/05_ai_intelligence.png) |
+
+---
+
 ## 🏛️ Ecosystem Architecture & Core Modules
 
 ### 1. 💳 Personal Finance
@@ -74,7 +90,7 @@ python run_finsphere.py
 
 ### Option 3: Direct Streamlit CLI
 ```bash
-streamlit run finsphere/app.py
+python -m streamlit run finsphere/app.py
 ```
 
 ---
